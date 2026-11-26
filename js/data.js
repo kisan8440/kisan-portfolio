@@ -1,0 +1,95 @@
+export const skills = [
+  { name: "Node.js", keywords: ["node.js"] },
+  { name: "Express.js", keywords: ["express.js"] },
+  { name: "REST APIs", keywords: ["rest"] },
+  { name: "Microservices", keywords: ["microservices"] },
+  { name: "MySQL", keywords: ["mysql"] },
+  { name: "MongoDB", keywords: ["mongodb"] },
+  { name: "SQL Server", keywords: ["sql server"] },
+  { name: "Redis", keywords: ["redis"] },
+  { name: "PHP", keywords: ["php"] },
+  { name: "Laravel", keywords: ["laravel"] },
+  { name: "CakePHP", keywords: ["cakephp"] },
+  { name: "YII", keywords: ["yii"] },
+  { name: "React.js", keywords: ["react.js"] },
+  { name: "Next.js", keywords: ["next.js"] },
+  { name: "GraphQL", keywords: ["graphql"] },
+  { name: "Claude", keywords: ["claude"] },
+  { name: "Cursor", keywords: ["cursor"] },
+  { name: "Prompt engineering", keywords: ["prompt engineering"] },
+  { name: "LLM workflows", keywords: ["llm"] },
+  { name: "RAG", keywords: ["rag"] },
+  { name: "Agentic systems", keywords: ["agentic"] },
+  { name: "Role-based access", keywords: ["role-based access"] },
+  { name: "Payment integrations", keywords: ["payments"] },
+];
+
+export const projects = [
+  {
+    id: "resolveiq",
+    title: "ResolveIQ",
+    domain: "Legal-tech",
+    filter: "legal",
+    client: "Al Tamimi & Company",
+    summary:
+      "QFC-compliant legal case management: real-time case tracking, document lifecycle, and role-based access.",
+    stack: ["Node.js", "Express.js", "React.js", "MySQL"],
+    keywords: ["node.js", "express.js", "react.js", "mysql", "legal", "role-based access"],
+  },
+  {
+    id: "promox",
+    title: "PromoXCRM",
+    domain: "CRM",
+    filter: "crm",
+    client: "Business operations",
+    summary:
+      "Full-cycle CRM backend for client presentations, orders, invoicing, and accounting reconciliation.",
+    stack: ["Node.js", "Express.js", "React.js", "MongoDB"],
+    keywords: ["node.js", "express.js", "react.js", "mongodb", "crm", "fintech"],
+  },
+  {
+    id: "tagmix",
+    title: "TagMix",
+    domain: "Media",
+    filter: "media",
+    client: "Live music",
+    summary:
+      "High-traffic multimedia platform for live events, with audio and video delivery workflows.",
+    stack: ["Node.js", "React.js", "PHP", "MySQL"],
+    keywords: ["node.js", "react.js", "php", "mysql", "media"],
+  },
+  {
+    id: "gtf",
+    title: "Get Together Finance",
+    domain: "EdTech",
+    filter: "edtech",
+    client: "Investment education",
+    summary: "Online platform delivering structured finance and investing courses.",
+    stack: ["PHP", "Laravel", "MySQL"],
+    keywords: ["php", "laravel", "mysql", "edtech", "fintech"],
+  },
+  {
+    id: "indecs",
+    title: "Indecs",
+    domain: "Data",
+    filter: "data",
+    client: "User data platform",
+    summary: "Structured user-data management with role-based access and data governance.",
+    stack: ["PHP", "YII", "MySQL"],
+    keywords: ["php", "yii", "mysql", "role-based access"],
+  },
+  {
+    id: "satsuma",
+    title: "Satsumatest",
+    domain: "Legal",
+    filter: "legal",
+    client: "Law Society",
+    summary: "Law Society website with MVC architecture, form processing, and application routing.",
+    stack: ["PHP", "CakePHP", "MySQL"],
+    keywords: ["php", "cakephp", "mysql", "legal"],
+  },
+];
+
+export const sampleJob = `Node.js Developer — Agentic AI
+
+We need a backend engineer to design REST APIs with Node.js and Express, integrate tools for LLM agents, and shape RAG workflows. Production experience with MySQL or MongoDB, role-based access, and prompt engineering with Claude or Cursor is important. Legal-tech or CRM domain experience is a plus.`;
